@@ -1,0 +1,17 @@
+Image,Method,PSNR_dB,SSIM
+image_01.png,Baseline,21.9667,0.7435
+image_01.png,Contrast Stretching,18.4871,0.5867
+image_01.png,Histogram Equalization,16.9895,0.5724
+image_01.png,Bilateral Filter,21.944,0.8039
+image_02.png,Baseline,17.468,0.5197
+image_02.png,Contrast Stretching,20.7717,0.4715
+image_02.png,Histogram Equalization,7.41,0.1115
+image_02.png,Bilateral Filter,17.5052,0.6395
+image_03.png,Baseline,18.7173,0.6975
+image_03.png,Contrast Stretching,21.6132,0.5244
+image_03.png,Histogram Equalization,16.1759,0.3579
+image_03.png,Bilateral Filter,18.8191,0.91
+image_04.png,Baseline,15.6953,0.1756
+image_04.png,Contrast Stretching,12.7803,0.0642
+image_04.png,Histogram Equalization,5.5623,0.0281
+image_04.png,Bilateral Filter,15.7361,0.1856
